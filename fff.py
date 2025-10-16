@@ -1,0 +1,9 @@
+number=[1,2,3,4,5]
+
+odd=[]
+
+for i in number:
+        if i % 2==0:
+                print(i,"is odd number")
+
+
